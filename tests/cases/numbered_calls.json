@@ -1,0 +1,37 @@
+{
+  "origin": "real: numbered list of calls; NVGS is the venue (name made up)",
+  "today": "2026-07-01",
+  "notes": "No year: read in July 2026, so August 2026, which the weekdays confirm. The performance has no end time, so it lasts 3 hours.",
+  "events": [
+    {
+      "date": "2026-08-09",
+      "start": "14:00",
+      "end": "17:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-08-10",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-08-14",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-08-16",
+      "start": "11:00",
+      "end": "13:00",
+      "type": "Sound Check"
+    },
+    {
+      "date": "2026-08-16",
+      "start": "14:30",
+      "end": "17:30",
+      "type": "Performance"
+    }
+  ]
+}

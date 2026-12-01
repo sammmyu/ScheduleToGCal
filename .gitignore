@@ -1,0 +1,11 @@
+# Google sign-in secrets: never commit
+credentials.json
+token.json
+
+# Local environment and editor files
+.venv/
+__pycache__/
+.vscode/
+
+# Schedules you paste in
+schedule.txt

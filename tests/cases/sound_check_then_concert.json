@@ -1,0 +1,25 @@
+{
+  "origin": "real: two lines copied from a browser console (the first ends in \"debugger eval code:1:108\"); venue names made up",
+  "today": "2026-12-01",
+  "notes": "\"4pm\" is the sound check's start, not its end: it ends when the concert starts at 6pm. The concert has no end time, so it lasts 3 hours. The model once read 4pm as the end and made the sound check 12:00-16:00.",
+  "events": [
+    {
+      "date": "2026-12-10",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-12-12",
+      "start": "16:00",
+      "end": "18:00",
+      "type": "Sound Check"
+    },
+    {
+      "date": "2026-12-12",
+      "start": "18:00",
+      "end": "21:00",
+      "type": "Concert"
+    }
+  ]
+}

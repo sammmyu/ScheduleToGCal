@@ -1,0 +1,127 @@
+{
+  "origin": "real: AIPowerEventGen/sampleDates.csv with the old type codes removed",
+  "today": "2024-08-20",
+  "notes": "Times have no am/pm (evening rule). \"22st\" is a typo in the original.",
+  "events": [
+    {
+      "date": "2024-08-26",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-08-28",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-08-30",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-01",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-02",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-05",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-06",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-08",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-11",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-12",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-13",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-15",
+      "start": "15:00",
+      "end": "17:00",
+      "type": "Performance"
+    },
+    {
+      "date": "2024-09-17",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-18",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Performance"
+    },
+    {
+      "date": "2024-09-19",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-20",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2024-09-21",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Performance"
+    },
+    {
+      "date": "2024-09-22",
+      "start": "15:00",
+      "end": "17:00",
+      "type": "Performance"
+    },
+    {
+      "date": "2024-09-24",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Performance"
+    },
+    {
+      "date": "2024-09-25",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Performance"
+    }
+  ]
+}

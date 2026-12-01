@@ -1,0 +1,61 @@
+{
+  "origin": "real: concert email; \"ONCERT\" is a typo in the original; venue names made up",
+  "today": "2021-05-01",
+  "notes": "Year unknown: the weekdays fit 2021 and 2027, so it is read in May 2021. The sound check has no end time, so it ends when the concert starts. The concert lasts 3 hours. Every rehearsal takes its time from \"All rehearsals will be from 7.30-10pm\".",
+  "events": [
+    {
+      "date": "2021-07-25",
+      "start": "11:30",
+      "end": "14:00",
+      "type": "Sound Check"
+    },
+    {
+      "date": "2021-07-25",
+      "start": "14:00",
+      "end": "17:00",
+      "type": "Concert"
+    },
+    {
+      "date": "2021-06-17",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-06-24",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-06-28",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-07-01",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-07-08",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-07-15",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2021-07-22",
+      "start": "19:30",
+      "end": "22:00",
+      "type": "Rehearsal"
+    }
+  ]
+}

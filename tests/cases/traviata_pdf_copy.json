@@ -1,0 +1,55 @@
+{
+  "origin": "synthetic: PDF copy where each cell lands on its own line",
+  "today": "2026-11-22",
+  "notes": "Date, time and description on separate lines. No year: March 2027. \"10:00 – 1:00\" is 10am to 1pm.",
+  "events": [
+    {
+      "date": "2027-03-01",
+      "start": "18:30",
+      "end": "21:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2027-03-03",
+      "start": "18:30",
+      "end": "21:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2027-03-06",
+      "start": "10:00",
+      "end": "13:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2027-03-09",
+      "start": "19:00",
+      "end": "22:00",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2027-03-14",
+      "start": "11:00",
+      "end": "17:00",
+      "type": "Sitzprobe"
+    },
+    {
+      "date": "2027-03-17",
+      "start": "18:00",
+      "end": "22:00",
+      "type": "Dress Rehearsal"
+    },
+    {
+      "date": "2027-03-19",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Performance"
+    },
+    {
+      "date": "2027-03-20",
+      "start": "14:00",
+      "end": "17:00",
+      "type": "Performance"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "origin": "real: AIPowerEventGen/inputDates.csv with the old type codes removed",
+  "today": "2026-09-24",
+  "notes": "No year: next occurrence after today is 2026. The old CSV marked 11 Oct as Sitzprobe (s) and Performance (p) with type codes, but the text has no type words, so the rule gives Rehearsal.",
+  "events": [
+    {
+      "date": "2026-10-06",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-10-08",
+      "start": "19:30",
+      "end": "22:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-10-11",
+      "start": "13:30",
+      "end": "14:30",
+      "type": "Rehearsal"
+    },
+    {
+      "date": "2026-10-11",
+      "start": "15:00",
+      "end": "17:00",
+      "type": "Rehearsal"
+    }
+  ]
+}
